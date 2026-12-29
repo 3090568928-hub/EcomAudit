@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecom-audit"
+version = "1.0.0"
+description = "Cross-platform e-commerce apparel copywriting compliance scanner and 6-dimensional visual quality scorer."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = [
+    "Pillow>=10.0",
+    "numpy>=1.26",
+]
+authors = [{ name = "3090568928-hub" }]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Text Processing",
+]
+
+[project.scripts]
+ecom-audit = "ecom_audit:main"
+
+[project.urls]
+Repository = "https://github.com/3090568928-hub/EcomAudit"
+
+[tool.setuptools]
+py-modules = ["ecom_audit", "copy_rules", "visual_scorer", "report_html"]
